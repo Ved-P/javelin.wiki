@@ -10,7 +10,7 @@ To run Javelin, you will need to have a JRE (Java Runtime Environment) installed
 
 1. Download `Javelin.jar` from [GitHub](https://github.com/Ved-P/javelin/blob/main/Javelin.jar).
 2. Open a terminal window, such as Command Prompt or PowerShell for Windows.
-3. Navigate to the directory where you downloaded 'Javelin.jar'. In Command Prompt:
+3. Navigate to the directory where you downloaded 'Javelin.jar'. In Command Prompt or PowerShell:
    ```sh
    cd C:\MyDirectory
    ```
